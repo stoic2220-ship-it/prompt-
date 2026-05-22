@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Generator",
+  "description": "An AI-powered tool that helps you engineer high-quality prompts based on your needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
